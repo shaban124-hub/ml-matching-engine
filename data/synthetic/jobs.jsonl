@@ -1,0 +1,60 @@
+{"created_at": "2026-01-01T19:13:06Z", "job_id": "J001", "preferred_skills": "machine-learning, javascript, Data Visualization,  sql", "required_skills": "torch, TF, Python, stats", "title": "AI Engineer"}
+{"created_at": "2026-02-27T21:43:23Z", "job_id": "J002", "preferred_skills": "FastAPI, Deep Learning", "required_skills": "machine-learning, pd, NodeJS", "title": "Full Stack Developer"}
+{"created_at": "2026-02-14T08:30:22Z", "job_id": "J003", "preferred_skills": "statistics, NumPy, js , scikit-learn", "required_skills": "react , MySQL", "title": "NLP Engineer"}
+{"created_at": "2026-05-09T13:00:12Z", "job_id": "J004", "preferred_skills": "Git, Deep Learning", "required_skills": "fastapi, JS, dataviz", "title": "Data Analyst"}
+{"created_at": "2026-01-30T17:37:26Z", "job_id": "J005", "preferred_skills": "torch", "required_skills": "Data Visualization, DL, Microsoft Excel", "title": "BI Analyst"}
+{"created_at": "2026-06-11T07:07:20Z", "job_id": "J006", "preferred_skills": "numpy", "required_skills": "dataviz, Node, torch, excel", "title": "Python Developer"}
+{"created_at": "2026-03-11T12:02:11Z", "job_id": "J007", "preferred_skills": "node js, statistics", "required_skills": "sql, excel", "title": "Backend Engineer"}
+{"created_at": "2026-01-18T11:48:56Z", "job_id": "J008", "preferred_skills": "scikit-learn, React, Microsoft Excel, Pandas", "required_skills": "NodeJS, Git, Deep Learning", "title": "NLP Engineer"}
+{"created_at": "2026-01-19T10:43:29Z", "job_id": "J009", "preferred_skills": "natural language processing, ML, Scikit Learn, fastapi, torch, React", "required_skills": "Docker, Excel", "title": "ML Engineer"}
+{"created_at": "2026-06-08T06:00:31Z", "job_id": "J010", "preferred_skills": "numpy", "required_skills": "dataviz, fastapi, Git", "title": "Backend Engineer"}
+{"created_at": "2026-01-21T03:20:17Z", "job_id": "J011", "preferred_skills": "sql, Machine Learning, FastAPI", "required_skills": "github , excel, Python", "title": "Backend Engineer"}
+{"created_at": "2026-01-09T22:14:47Z", "job_id": "J012", "preferred_skills": "github , Node.js, js , PYTHON", "required_skills": "TensorFlow, sklearn, react ", "title": "Data Engineer"}
+{"created_at": "2026-03-09T03:18:33Z", "job_id": "J013", "preferred_skills": "", "required_skills": "NLP, numpy, matplotlib, ml ", "title": "NLP Engineer"}
+{"created_at": "2026-01-10T18:39:04Z", "job_id": "J014", "preferred_skills": "seaborn, NumPy, docker, natural language processing", "required_skills": "FastAPI, Statistics, neural nets", "title": "Backend Engineer"}
+{"created_at": "2026-01-20T22:21:09Z", "job_id": "J015", "preferred_skills": "PostgreSQL, pytorch, Excel, neural nets, TensorFlow", "required_skills": "ml , Statistics, PYTHON", "title": "Data Engineer"}
+{"created_at": "2026-06-13T22:48:16Z", "job_id": "J016", "preferred_skills": "python , Node.js, tensorflow", "required_skills": "torch, deep learning, Power BI, docker", "title": "Python Developer"}
+{"created_at": "2026-05-17T08:00:17Z", "job_id": "J017", "preferred_skills": "Scikit Learn, pd, Postgres, machine-learning, DL", "required_skills": "NumPy, stats", "title": "AI Engineer"}
+{"created_at": "2026-01-24T10:42:58Z", "job_id": "J018", "preferred_skills": "", "required_skills": "Deep Learning, GitHub, sklearn, FastAPI", "title": "BI Analyst"}
+{"created_at": "2026-04-13T23:40:37Z", "job_id": "J019", "preferred_skills": "keras, np, deep learning, PYTHON, SQL", "required_skills": "JavaScript, react ", "title": "Data Engineer"}
+{"created_at": "2026-03-17T05:26:27Z", "job_id": "J020", "preferred_skills": "", "required_skills": "statistics, torch, sklearn, Git", "title": "Data Engineer"}
+{"created_at": "2026-05-19T05:34:29Z", "job_id": "J021", "preferred_skills": "PyTorch, NodeJS, dataframes, stats, MS Excel", "required_skills": "numpy, MySQL, PYTHON", "title": "BI Analyst"}
+{"created_at": "2026-05-26T05:19:15Z", "job_id": "J022", "preferred_skills": "np, github , react , containers", "required_skills": "Javascript, TF, Statistics, node js", "title": "Junior Data Scientist"}
+{"created_at": "2026-05-15T02:24:18Z", "job_id": "J023", "preferred_skills": " sql, JS, Docker, React", "required_skills": "NodeJS, pytorch, matplotlib, MS Excel", "title": "Data Analyst"}
+{"created_at": "2026-05-15T13:18:58Z", "job_id": "J024", "preferred_skills": "neural nets, Pandas, torch, ML", "required_skills": "Javascript, statistics", "title": "Data Engineer"}
+{"created_at": "2026-06-01T15:22:25Z", "job_id": "J025", "preferred_skills": "", "required_skills": "Python, TF, PyTorch, np", "title": "Data Analyst"}
+{"created_at": "2026-02-24T04:45:26Z", "job_id": "J026", "preferred_skills": "fastapi, TensorFlow, docker", "required_skills": "machine learning, Pandas, Javascript, SQL", "title": "ML Engineer"}
+{"created_at": "2026-01-15T03:38:56Z", "job_id": "J027", "preferred_skills": "Git, TF, Power BI, Postgres, machine-learning, pd", "required_skills": "nlp, fastapi", "title": "Data Analyst"}
+{"created_at": "2026-02-11T10:18:02Z", "job_id": "J028", "preferred_skills": "github , Docker, python , nlp", "required_skills": "Postgres, machine-learning", "title": "BI Analyst"}
+{"created_at": "2026-05-05T17:10:07Z", "job_id": "J029", "preferred_skills": "PYTHON, sql", "required_skills": "np, pandas, Node.js, JS", "title": "Backend Engineer"}
+{"created_at": "2026-05-07T12:20:29Z", "job_id": "J030", "preferred_skills": "python , react , SkLearn, Statistics, JS", "required_skills": "ML, Deep Learning, np", "title": "Full Stack Developer"}
+{"created_at": "2026-06-17T22:57:47Z", "job_id": "J031", "preferred_skills": "statistics", "required_skills": "NumPy,  sql, Docker, excel", "title": "Full Stack Developer"}
+{"created_at": "2026-04-19T08:51:39Z", "job_id": "J032", "preferred_skills": "PyTorch, Docker, pandas, NumPy, Scikit Learn", "required_skills": "MS Excel, JavaScript", "title": "Backend Engineer"}
+{"created_at": "2026-03-17T15:12:36Z", "job_id": "J033", "preferred_skills": "PyTorch", "required_skills": "keras, ml , natural language processing", "title": "Backend Engineer"}
+{"created_at": "2026-06-02T19:10:55Z", "job_id": "J034", "preferred_skills": "", "required_skills": "stats, dataviz, Docker, DL", "title": "ML Engineer"}
+{"created_at": "2026-02-27T06:41:57Z", "job_id": "J035", "preferred_skills": "js , torch", "required_skills": "docker, NodeJS, ReactJS, python", "title": "Data Analyst"}
+{"created_at": "2026-03-01T03:57:49Z", "job_id": "J036", "preferred_skills": "dataviz, Fast API, Deep Learning", "required_skills": "Node, dataframes", "title": "Data Analyst"}
+{"created_at": "2026-06-05T06:41:09Z", "job_id": "J037", "preferred_skills": "PyTorch, FastAPI, containers", "required_skills": "pd, javascript", "title": "AI Engineer"}
+{"created_at": "2026-02-25T08:50:07Z", "job_id": "J038", "preferred_skills": "React.js, Docker, Fast API, np, tensorflow, SQL", "required_skills": "neural nets, stats", "title": "AI Engineer"}
+{"created_at": "2026-03-02T19:41:12Z", "job_id": "J039", "preferred_skills": "Scikit Learn, ML, github , NodeJS, SQL", "required_skills": "Docker, Javascript, np", "title": "Data Engineer"}
+{"created_at": "2026-04-05T13:27:04Z", "job_id": "J040", "preferred_skills": "docker", "required_skills": "ml , pytorch, text mining, pd", "title": "NLP Engineer"}
+{"created_at": "2026-01-08T02:49:50Z", "job_id": "J041", "preferred_skills": "Docker, NLP, torch, react , Postgres, sklearn", "required_skills": "Excel, Git", "title": "Python Developer"}
+{"created_at": "2026-06-14T15:52:54Z", "job_id": "J042", "preferred_skills": "GitHub, Javascript, Excel, NodeJS", "required_skills": "nlp, statistical analysis, scikit-learn, fastapi", "title": "Python Developer"}
+{"created_at": "2026-03-13T17:41:33Z", "job_id": "J043", "preferred_skills": "docker, sklearn, Node.js, python ", "required_skills": "github , MySQL, FastAPI, ReactJS", "title": "Junior Data Scientist"}
+{"created_at": "2026-05-17T15:38:55Z", "job_id": "J044", "preferred_skills": "pd, Statistics", "required_skills": "Deep Learning, JavaScript,  sql", "title": "Backend Engineer"}
+{"created_at": "2026-06-03T22:03:05Z", "job_id": "J045", "preferred_skills": "numpy, JS, MySQL, nodejs", "required_skills": "natural language processing, keras, git, Python3", "title": "ML Engineer"}
+{"created_at": "2026-03-22T12:14:23Z", "job_id": "J046", "preferred_skills": "docker, Excel, deep learning", "required_skills": "matplotlib, sql, FastAPI, ReactJS", "title": "Python Developer"}
+{"created_at": "2026-05-03T05:52:15Z", "job_id": "J047", "preferred_skills": "Statistics, sql, tensorflow, NodeJS", "required_skills": "Excel, sklearn", "title": "BI Analyst"}
+{"created_at": "2026-02-03T02:53:55Z", "job_id": "J048", "preferred_skills": "statistics, docker, text mining, js ", "required_skills": "Deep Learning, Fast API, TF, Git", "title": "Data Engineer"}
+{"created_at": "2026-03-16T20:22:57Z", "job_id": "J049", "preferred_skills": "docker", "required_skills": "pytorch, Fast API, Git, nlp", "title": "NLP Engineer"}
+{"created_at": "2026-06-02T05:05:26Z", "job_id": "J050", "preferred_skills": "js , torch, scikit-learn", "required_skills": "Excel, matplotlib", "title": "Data Engineer"}
+{"created_at": "2026-06-03T07:35:44Z", "job_id": "J051", "preferred_skills": "docker, scikit-learn, np, keras, NodeJS, text mining", "required_skills": "Postgres, Microsoft Excel", "title": "BI Analyst"}
+{"created_at": "2026-04-12T11:12:57Z", "job_id": "J052", "preferred_skills": "pytorch, FastAPI, scikit-learn, Machine Learning, Python3", "required_skills": "pd, Microsoft Excel", "title": "ML Engineer"}
+{"created_at": "2026-03-24T17:38:15Z", "job_id": "J053", "preferred_skills": "", "required_skills": "PostgreSQL, seaborn, Python, javascript", "title": "NLP Engineer"}
+{"created_at": "2026-05-31T08:00:28Z", "job_id": "J054", "preferred_skills": "pytorch, dataframes, node js, fastapi, np, JS", "required_skills": "text mining, tensorflow", "title": "BI Analyst"}
+{"created_at": "2026-01-02T00:39:22Z", "job_id": "J055", "preferred_skills": "ML, React, python, dataframes, containers", "required_skills": "Fast API, Microsoft Excel", "title": "AI Engineer"}
+{"created_at": "2026-01-08T07:57:09Z", "job_id": "J056", "preferred_skills": "PyTorch, containers", "required_skills": "FastAPI, Scikit Learn", "title": "Python Developer"}
+{"created_at": "2026-04-10T03:19:31Z", "job_id": "J057", "preferred_skills": "tensorflow, PyTorch, containers", "required_skills": "PYTHON, SQL, NodeJS, DL", "title": "Backend Engineer"}
+{"created_at": "2026-05-17T15:06:57Z", "job_id": "J058", "preferred_skills": "neural nets, dataframes, excel, np, Data Visualization, containers", "required_skills": "ml , GitHub", "title": "Python Developer"}
+{"created_at": "2026-04-22T15:15:34Z", "job_id": "J059", "preferred_skills": "dataframes", "required_skills": "Docker, statistics, nodejs", "title": "Python Developer"}
+{"created_at": "2026-04-15T10:48:41Z", "job_id": "J060", "preferred_skills": "", "required_skills": "natural language processing, GitHub, PyTorch, MS Excel", "title": "ML Engineer"}
